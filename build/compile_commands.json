@@ -1,0 +1,176 @@
+[
+{
+  "directory": "/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/build",
+  "command": "/usr/bin/gcc  -I/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/includes -g -o CMakeFiles/Platformer.dir/src/main.c.o -c /home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/main.c",
+  "file": "/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/main.c",
+  "output": "CMakeFiles/Platformer.dir/src/main.c.o"
+},
+{
+  "directory": "/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/build",
+  "command": "/usr/bin/gcc  -I/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/includes -g -o CMakeFiles/Platformer.dir/src/application.c.o -c /home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/application.c",
+  "file": "/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/application.c",
+  "output": "CMakeFiles/Platformer.dir/src/application.c.o"
+},
+{
+  "directory": "/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/build",
+  "command": "/usr/bin/gcc  -I/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/includes -g -o CMakeFiles/Platformer.dir/src/tile_map.c.o -c /home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/tile_map.c",
+  "file": "/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/tile_map.c",
+  "output": "CMakeFiles/Platformer.dir/src/tile_map.c.o"
+},
+{
+  "directory": "/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/build",
+  "command": "/usr/bin/gcc  -I/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/includes -g -o CMakeFiles/Platformer.dir/src/scene.c.o -c /home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/scene.c",
+  "file": "/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/scene.c",
+  "output": "CMakeFiles/Platformer.dir/src/scene.c.o"
+},
+{
+  "directory": "/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/build",
+  "command": "/usr/bin/gcc  -I/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/includes -g -o CMakeFiles/Platformer.dir/src/scenes/main_scene.c.o -c /home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/scenes/main_scene.c",
+  "file": "/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/scenes/main_scene.c",
+  "output": "CMakeFiles/Platformer.dir/src/scenes/main_scene.c.o"
+},
+{
+  "directory": "/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/build",
+  "command": "/usr/bin/gcc  -I/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/includes -g -o CMakeFiles/Platformer.dir/src/scenes/edit_scene.c.o -c /home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/scenes/edit_scene.c",
+  "file": "/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/scenes/edit_scene.c",
+  "output": "CMakeFiles/Platformer.dir/src/scenes/edit_scene.c.o"
+},
+{
+  "directory": "/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/build",
+  "command": "/usr/bin/gcc  -I/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/includes -g -o CMakeFiles/Platformer.dir/src/scenes/edit_exit_scene.c.o -c /home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/scenes/edit_exit_scene.c",
+  "file": "/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/scenes/edit_exit_scene.c",
+  "output": "CMakeFiles/Platformer.dir/src/scenes/edit_exit_scene.c.o"
+},
+{
+  "directory": "/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/build",
+  "command": "/usr/bin/gcc  -I/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/includes -g -o CMakeFiles/Platformer.dir/src/scenes/main_menu_scene.c.o -c /home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/scenes/main_menu_scene.c",
+  "file": "/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/scenes/main_menu_scene.c",
+  "output": "CMakeFiles/Platformer.dir/src/scenes/main_menu_scene.c.o"
+},
+{
+  "directory": "/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/build",
+  "command": "/usr/bin/gcc  -I/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/includes -g -o CMakeFiles/Platformer.dir/src/scenes/ui_test_scene.c.o -c /home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/scenes/ui_test_scene.c",
+  "file": "/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/scenes/ui_test_scene.c",
+  "output": "CMakeFiles/Platformer.dir/src/scenes/ui_test_scene.c.o"
+},
+{
+  "directory": "/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/build",
+  "command": "/usr/bin/gcc  -I/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/includes -g -o CMakeFiles/Platformer.dir/src/scenes/win_scene.c.o -c /home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/scenes/win_scene.c",
+  "file": "/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/scenes/win_scene.c",
+  "output": "CMakeFiles/Platformer.dir/src/scenes/win_scene.c.o"
+},
+{
+  "directory": "/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/build",
+  "command": "/usr/bin/gcc  -I/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/includes -g -o CMakeFiles/Platformer.dir/src/scenes/loose_scene.c.o -c /home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/scenes/loose_scene.c",
+  "file": "/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/scenes/loose_scene.c",
+  "output": "CMakeFiles/Platformer.dir/src/scenes/loose_scene.c.o"
+},
+{
+  "directory": "/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/build",
+  "command": "/usr/bin/gcc  -I/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/includes -g -o CMakeFiles/Platformer.dir/src/camera.c.o -c /home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/camera.c",
+  "file": "/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/camera.c",
+  "output": "CMakeFiles/Platformer.dir/src/camera.c.o"
+},
+{
+  "directory": "/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/build",
+  "command": "/usr/bin/gcc  -I/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/includes -g -o CMakeFiles/Platformer.dir/src/display.c.o -c /home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/display.c",
+  "file": "/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/display.c",
+  "output": "CMakeFiles/Platformer.dir/src/display.c.o"
+},
+{
+  "directory": "/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/build",
+  "command": "/usr/bin/gcc  -I/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/includes -g -o CMakeFiles/Platformer.dir/src/display_ui_text.c.o -c /home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/display_ui_text.c",
+  "file": "/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/display_ui_text.c",
+  "output": "CMakeFiles/Platformer.dir/src/display_ui_text.c.o"
+},
+{
+  "directory": "/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/build",
+  "command": "/usr/bin/gcc  -I/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/includes -g -o CMakeFiles/Platformer.dir/src/display_ui_button.c.o -c /home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/display_ui_button.c",
+  "file": "/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/display_ui_button.c",
+  "output": "CMakeFiles/Platformer.dir/src/display_ui_button.c.o"
+},
+{
+  "directory": "/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/build",
+  "command": "/usr/bin/gcc  -I/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/includes -g -o CMakeFiles/Platformer.dir/src/global_scene_data.c.o -c /home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/global_scene_data.c",
+  "file": "/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/global_scene_data.c",
+  "output": "CMakeFiles/Platformer.dir/src/global_scene_data.c.o"
+},
+{
+  "directory": "/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/build",
+  "command": "/usr/bin/gcc  -I/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/includes -g -o CMakeFiles/Platformer.dir/src/tile.c.o -c /home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/tile.c",
+  "file": "/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/tile.c",
+  "output": "CMakeFiles/Platformer.dir/src/tile.c.o"
+},
+{
+  "directory": "/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/build",
+  "command": "/usr/bin/gcc  -I/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/includes -g -o CMakeFiles/Platformer.dir/src/tiles/0-air_tile.c.o -c /home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/tiles/0-air_tile.c",
+  "file": "/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/tiles/0-air_tile.c",
+  "output": "CMakeFiles/Platformer.dir/src/tiles/0-air_tile.c.o"
+},
+{
+  "directory": "/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/build",
+  "command": "/usr/bin/gcc  -I/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/includes -g -o CMakeFiles/Platformer.dir/src/tiles/1-block_tile.c.o -c /home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/tiles/1-block_tile.c",
+  "file": "/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/tiles/1-block_tile.c",
+  "output": "CMakeFiles/Platformer.dir/src/tiles/1-block_tile.c.o"
+},
+{
+  "directory": "/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/build",
+  "command": "/usr/bin/gcc  -I/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/includes -g -o CMakeFiles/Platformer.dir/src/tiles/2-rotator_tile.c.o -c /home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/tiles/2-rotator_tile.c",
+  "file": "/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/tiles/2-rotator_tile.c",
+  "output": "CMakeFiles/Platformer.dir/src/tiles/2-rotator_tile.c.o"
+},
+{
+  "directory": "/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/build",
+  "command": "/usr/bin/gcc  -I/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/includes -g -o CMakeFiles/Platformer.dir/src/tiles/3-win_tile.c.o -c /home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/tiles/3-win_tile.c",
+  "file": "/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/tiles/3-win_tile.c",
+  "output": "CMakeFiles/Platformer.dir/src/tiles/3-win_tile.c.o"
+},
+{
+  "directory": "/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/build",
+  "command": "/usr/bin/gcc  -I/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/includes -g -o CMakeFiles/Platformer.dir/src/tiles/4-loose_tile.c.o -c /home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/tiles/4-loose_tile.c",
+  "file": "/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/tiles/4-loose_tile.c",
+  "output": "CMakeFiles/Platformer.dir/src/tiles/4-loose_tile.c.o"
+},
+{
+  "directory": "/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/build",
+  "command": "/usr/bin/gcc  -I/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/includes -g -o CMakeFiles/Platformer.dir/src/tiles/5-enemy_spawner_tile.c.o -c /home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/tiles/5-enemy_spawner_tile.c",
+  "file": "/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/tiles/5-enemy_spawner_tile.c",
+  "output": "CMakeFiles/Platformer.dir/src/tiles/5-enemy_spawner_tile.c.o"
+},
+{
+  "directory": "/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/build",
+  "command": "/usr/bin/gcc  -I/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/includes -g -o CMakeFiles/Platformer.dir/src/tiles/6-player_spawner_tile.c.o -c /home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/tiles/6-player_spawner_tile.c",
+  "file": "/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/tiles/6-player_spawner_tile.c",
+  "output": "CMakeFiles/Platformer.dir/src/tiles/6-player_spawner_tile.c.o"
+},
+{
+  "directory": "/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/build",
+  "command": "/usr/bin/gcc  -I/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/includes -g -o CMakeFiles/Platformer.dir/src/display_ui.c.o -c /home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/display_ui.c",
+  "file": "/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/display_ui.c",
+  "output": "CMakeFiles/Platformer.dir/src/display_ui.c.o"
+},
+{
+  "directory": "/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/build",
+  "command": "/usr/bin/gcc  -I/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/includes -g -o CMakeFiles/Platformer.dir/src/utilities.c.o -c /home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/utilities.c",
+  "file": "/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/utilities.c",
+  "output": "CMakeFiles/Platformer.dir/src/utilities.c.o"
+},
+{
+  "directory": "/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/build",
+  "command": "/usr/bin/gcc  -I/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/includes -g -o CMakeFiles/Platformer.dir/src/entity.c.o -c /home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/entity.c",
+  "file": "/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/entity.c",
+  "output": "CMakeFiles/Platformer.dir/src/entity.c.o"
+},
+{
+  "directory": "/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/build",
+  "command": "/usr/bin/gcc  -I/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/includes -g -o CMakeFiles/Platformer.dir/src/entities/player.c.o -c /home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/entities/player.c",
+  "file": "/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/entities/player.c",
+  "output": "CMakeFiles/Platformer.dir/src/entities/player.c.o"
+},
+{
+  "directory": "/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/build",
+  "command": "/usr/bin/gcc  -I/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/includes -g -o CMakeFiles/Platformer.dir/src/entities/enemy.c.o -c /home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/entities/enemy.c",
+  "file": "/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/src/entities/enemy.c",
+  "output": "CMakeFiles/Platformer.dir/src/entities/enemy.c.o"
+}
+]

@@ -1,0 +1,3 @@
+/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/build/CMakeFiles/Platformer.dir
+/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/build/CMakeFiles/edit_cache.dir
+/home/vicente-mcmahon/Documents/Programming/SDL/Current/Platformer/build/CMakeFiles/rebuild_cache.dir
